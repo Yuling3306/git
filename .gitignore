@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+dist/
+build/
+*.pyc
+__pycache__/
+node_modules/
+
+# Env
+.env
+.env.local
+.env.*.local
